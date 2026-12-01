@@ -1,0 +1,30 @@
+{
+    "name": "UCC IT Department Portal",
+    "short_name": "UCC IT Portal",
+    "background_color": "#160827",
+    "display": "standalone",
+    "description": "The University of the Commonwealth Caribbean Information Technology Department Portal.",
+    "theme_color": "#32105B",
+    "screenshots": [
+        {
+            "src": "screenshots/desktop.png",
+            "sizes": "1807x817",
+            "type": "image/png",
+            "form_factor": "wide"
+        },
+        {
+            "src": "screenshots/mobile.png",
+            "sizes": "390x691",
+            "type": "image/png",
+            "form_factor": "narrow"
+        }
+    ],
+    "start_url": "/",
+    "icons": [
+        {
+            "src": "logo.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
